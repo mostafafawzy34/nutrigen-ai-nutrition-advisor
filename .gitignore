@@ -1,0 +1,27 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node.js
+node_modules/
+.env
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+*.iml
+.idea/
+
+# OS files
+.DS_Store
+
+flutter/
+nutrigen-backend/
+~$*
+*.mov
+Project Documentation .zip
+*.mov
+*.zip
